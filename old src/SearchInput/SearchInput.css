@@ -1,0 +1,27 @@
+.search-input-wrapper {
+  position: relative;
+  display: flex;
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+  padding: 0 44px 0 20px;
+  font: inherit;
+  letter-spacing: 5%;
+  color: var(--text-h);
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--text-h) 20%, transparent);
+  border-radius: 999px;
+}
+
+.search-dropdown-wrapper.search-input__arrow {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}

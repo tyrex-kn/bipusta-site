@@ -1,0 +1,7 @@
+export {default as Categories} from "./Categories"
+export {default as HeroSection} from "./HeroSection"
+export {default as Collection} from "./Collection"
+export {default as LooksGallery} from "./LooksGallery/LooksGallery"
+export {default as ReadyToWear} from "./ReadyToWear"
+export {default as Reviews} from "./Reviews"
+export {default as SubscribeSection} from "./SubscribeSection"

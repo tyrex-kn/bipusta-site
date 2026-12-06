@@ -1,0 +1,51 @@
+header{
+    font-size: var(--h3);
+    font-weight: var(--w-h3);
+    /* letter-spacing: 5%; */
+    /* letter-spacing: 1px; */
+    letter-spacing: var(--ls-h);
+}
+
+.h-logo-section{
+    height: 58px;
+    padding: 20px 0 10px;
+    
+    white-space: nowrap;
+
+    display: grid;
+    align-items: center;
+    grid-template-columns: minmax(0, 1fr) 148px minmax(0, 1fr);
+    .h-user-block{
+        justify-content: end;
+    }
+    
+    .h-nav-block, .h-user-block{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+   
+       
+}
+
+.search-ico,
+.user-ico{
+    display: block;
+    flex-shrink: 0;
+    background-color: currentColor;
+    margin: 4px;
+}
+
+.search-ico{
+    width: 26px;
+    height: 26px;
+    -webkit-mask: url("../../assets/icons/search.svg") no-repeat center / contain;
+    mask: url("../../assets/icons/search.svg") no-repeat center / contain;
+}
+.user-ico{
+    width: 26px;
+    height: 30px;
+    -webkit-mask: url("../../assets/icons/user.svg") no-repeat center / contain;
+    mask: url("../../assets/icons/user.svg") no-repeat center / contain;
+}
+

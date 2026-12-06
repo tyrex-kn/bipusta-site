@@ -1,0 +1,21 @@
+.item-card-content{
+    display: grid;
+    row-gap: 10px;
+    span{
+        font-size: var(--h4);
+        font-weight: var(--w-h4);
+        color: var(--sub-text);
+    }    
+}
+
+.item-card__text{
+    display: grid;     
+}
+
+.item-card__img{
+    width: 100%;
+    /* 315px — ширина карточки при max-width: 1320px и 4 колонках (381px высота) */
+    aspect-ratio: 315 / 381;
+    object-fit: cover;
+}
+

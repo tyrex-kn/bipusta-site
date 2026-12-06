@@ -1,0 +1,24 @@
+.social-content{
+    display: flex;
+    flex-direction: column;
+    p{
+        font-size: var(--h3);
+        letter-spacing: var(--ls-h);
+        font-weight: 500;
+    }
+}
+
+.social-btn{
+    height: 42px;
+    width: 42px;
+    border-radius: 100%;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-list{
+    display: flex;
+    justify-content: space-between;
+}

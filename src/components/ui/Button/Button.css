@@ -1,0 +1,12 @@
+.btn-secondary{
+  color:currentColor;
+  font: inherit;
+  letter-spacing: var(--ls-h);
+  border:none;
+  border-radius: 999px;
+  cursor: pointer;
+  background: transparent;
+  box-shadow: var(--shadow);
+}
+
+

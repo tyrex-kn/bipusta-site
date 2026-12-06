@@ -1,0 +1,10 @@
+.content__main{
+  /* background: blue; */
+  display: flex;
+  flex-direction: column;
+  row-gap: 60px;
+}
+
+.content__main> div{
+  /* background: green; */
+}

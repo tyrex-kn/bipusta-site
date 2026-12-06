@@ -1,0 +1,33 @@
+.main-content{
+    /* height: 60vh; */
+    /* height: 1fr; */
+    margin-top: 100px;
+}
+
+
+.content-wrapper{
+    width: 100%;
+    max-width: 1320px;
+    min-width: 320px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    /**************************/
+    /* border:1px solid red; */
+}
+
+.logo{
+    display: block;
+    -webkit-mask: url("/logo.svg") no-repeat center / contain;
+    mask: url("/logo.svg") no-repeat center / contain;
+}
+
+.header-logo{
+    width: var(--w-logo);
+    height: var(--h-logo);
+    background-color: var(--b-bg);
+}
+.footer-logo{
+    width: calc(var(--w-logo)*4.2);
+    height: calc(var(--h-logo)*4.2);
+    background-color: var(--accent);
+}
