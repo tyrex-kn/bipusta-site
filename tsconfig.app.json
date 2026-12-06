@@ -22,5 +22,5 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src", "old src/SearchTags", "old src/SearchInput", "old src/SearchDropdowns", "old src/LoginButton"]
+  "include": ["src", "old_src/SearchTags", "old_src/SearchInput", "old_src/SearchDropdowns", "old_src/LoginButton"]
 }
